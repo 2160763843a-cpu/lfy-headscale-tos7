@@ -1,0 +1,181 @@
+[zh-cn]
+name = "Headscale（社区打包版）"
+auth = "LFY"
+descript = "开源自托管的 WireGuard 组网控制服务端，兼容 Tailscale 客户端并用于构建私有虚拟局域网，所有节点状态、密钥与配置均保存在您的本地 NAS 中。本应用由第三方开发者基于开源项目 Headscale（BSD-3-Clause）打包，非官方出品，且与 Tailscale Inc. 无关联。上游项目：https://github.com/juanfont/headscale"
+release_note = "1. 首次发布 0.29.9，原样引用官方 Docker Hub 多架构镜像 headscale/headscale:0.29.9-debug（支持 x86_64 / aarch64）。</br>2. 默认以非 root 用户（UID/GID 1000:1000）运行，首次启动自动原子生成默认 config.yaml（零硬编码凭据），持久化挂载 ./data 与 ./config，内置 /ko-app/headscale health 健康检查。"
+important = "需先在 TOS 应用中心安装并启用 DockerEngine，默认映射端口 18080。Headscale 为无内置管理界面的 CLI/API 控制服务端（直接访问端口 18080 仅显示极简页面），请通过 docker exec lfy-headscale headscale ... 命令管理用户与节点。投入生产前，请编辑 config/config.yaml 将占位的 server_url 与 dns.base_domain 替换为 HTTPS 反向代理后的真实域名。"
+
+[zh-hk]
+name = "Headscale（社群打包版）"
+auth = "LFY"
+descript = "開源自託管的 WireGuard 組網控制伺服器，相容 Tailscale 用戶端並用於建構私有虛擬區域網路，所有節點狀態、金鑰與設定均儲存在您的本地 NAS 中。本應用由第三方開發者基於開源專案 Headscale（BSD-3-Clause）打包，非官方出品，且與 Tailscale Inc. 無關聯。上游專案：https://github.com/juanfont/headscale"
+release_note = "1. 首次發佈 0.29.9，原樣引用官方 Docker Hub 多架構映像 headscale/headscale:0.29.9-debug（支援 x86_64 / aarch64）。</br>2. 預設以非 root 使用者（UID/GID 1000:1000）執行，首次啟動自動原子產生預設 config.yaml（零硬編碼憑證），持久化掛載 ./data 與 ./config，內建 /ko-app/headscale health 健康檢查。"
+important = "需先在 TOS 應用中心安裝並啟用 DockerEngine，預設對應連接埠 18080。Headscale 為無內建管理介面的 CLI/API 控制伺服器（直接存取連接埠 18080 僅顯示極簡頁面），請透過 docker exec lfy-headscale headscale ... 指令管理使用者與節點。投入生產前，請編輯 config/config.yaml 將預留的 server_url 與 dns.base_domain 替換為 HTTPS 反向代理後的真實網域。"
+
+[en-us]
+name = "Headscale (Community)"
+auth = "LFY"
+descript = "An open-source, self-hosted implementation of the Tailscale control server for private WireGuard mesh VPN networks, keeping all node state, keys, and configuration on your local NAS. Unofficial third-party package based on the open-source Headscale project (BSD-3-Clause License). Compatible with Tailscale clients; not affiliated with Tailscale Inc. Upstream: https://github.com/juanfont/headscale"
+release_note = "1. Initial release 0.29.9, unmodified packaging of the official Docker Hub multi-arch image headscale/headscale:0.29.9-debug (x86_64 / aarch64).</br>2. Runs as non-root user (UID/GID 1000:1000) with atomic first-boot default config.yaml generation (zero hardcoded secrets), persistent ./data and ./config storage, and /ko-app/headscale health check."
+important = "Requires DockerEngine to be installed and enabled from the TOS App Center (port 18080). Headscale is a CLI/API control server without a built-in admin Web UI (visiting port 18080 shows a minimal page); manage users and nodes via docker exec lfy-headscale headscale .... Before production use, edit config/config.yaml to replace placeholder server_url and dns.base_domain with your real HTTPS domain behind a reverse proxy."
+
+[ko-kr]
+name = "Headscale (Community)"
+auth = "LFY"
+descript = "An open-source, self-hosted implementation of the Tailscale control server for private WireGuard mesh VPN networks, keeping all node state, keys, and configuration on your local NAS. Unofficial third-party package based on the open-source Headscale project (BSD-3-Clause License). Compatible with Tailscale clients; not affiliated with Tailscale Inc. Upstream: https://github.com/juanfont/headscale"
+release_note = "1. Initial release 0.29.9, unmodified packaging of the official Docker Hub multi-arch image headscale/headscale:0.29.9-debug (x86_64 / aarch64).</br>2. Runs as non-root user (UID/GID 1000:1000) with atomic first-boot default config.yaml generation (zero hardcoded secrets), persistent ./data and ./config storage, and /ko-app/headscale health check."
+important = "Requires DockerEngine to be installed and enabled from the TOS App Center (port 18080). Headscale is a CLI/API control server without a built-in admin Web UI (visiting port 18080 shows a minimal page); manage users and nodes via docker exec lfy-headscale headscale .... Before production use, edit config/config.yaml to replace placeholder server_url and dns.base_domain with your real HTTPS domain behind a reverse proxy."
+
+[ja-jp]
+name = "Headscale (Community)"
+auth = "LFY"
+descript = "An open-source, self-hosted implementation of the Tailscale control server for private WireGuard mesh VPN networks, keeping all node state, keys, and configuration on your local NAS. Unofficial third-party package based on the open-source Headscale project (BSD-3-Clause License). Compatible with Tailscale clients; not affiliated with Tailscale Inc. Upstream: https://github.com/juanfont/headscale"
+release_note = "1. Initial release 0.29.9, unmodified packaging of the official Docker Hub multi-arch image headscale/headscale:0.29.9-debug (x86_64 / aarch64).</br>2. Runs as non-root user (UID/GID 1000:1000) with atomic first-boot default config.yaml generation (zero hardcoded secrets), persistent ./data and ./config storage, and /ko-app/headscale health check."
+important = "Requires DockerEngine to be installed and enabled from the TOS App Center (port 18080). Headscale is a CLI/API control server without a built-in admin Web UI (visiting port 18080 shows a minimal page); manage users and nodes via docker exec lfy-headscale headscale .... Before production use, edit config/config.yaml to replace placeholder server_url and dns.base_domain with your real HTTPS domain behind a reverse proxy."
+
+[de-de]
+name = "Headscale (Community)"
+auth = "LFY"
+descript = "An open-source, self-hosted implementation of the Tailscale control server for private WireGuard mesh VPN networks, keeping all node state, keys, and configuration on your local NAS. Unofficial third-party package based on the open-source Headscale project (BSD-3-Clause License). Compatible with Tailscale clients; not affiliated with Tailscale Inc. Upstream: https://github.com/juanfont/headscale"
+release_note = "1. Initial release 0.29.9, unmodified packaging of the official Docker Hub multi-arch image headscale/headscale:0.29.9-debug (x86_64 / aarch64).</br>2. Runs as non-root user (UID/GID 1000:1000) with atomic first-boot default config.yaml generation (zero hardcoded secrets), persistent ./data and ./config storage, and /ko-app/headscale health check."
+important = "Requires DockerEngine to be installed and enabled from the TOS App Center (port 18080). Headscale is a CLI/API control server without a built-in admin Web UI (visiting port 18080 shows a minimal page); manage users and nodes via docker exec lfy-headscale headscale .... Before production use, edit config/config.yaml to replace placeholder server_url and dns.base_domain with your real HTTPS domain behind a reverse proxy."
+
+[fr-fr]
+name = "Headscale (Community)"
+auth = "LFY"
+descript = "An open-source, self-hosted implementation of the Tailscale control server for private WireGuard mesh VPN networks, keeping all node state, keys, and configuration on your local NAS. Unofficial third-party package based on the open-source Headscale project (BSD-3-Clause License). Compatible with Tailscale clients; not affiliated with Tailscale Inc. Upstream: https://github.com/juanfont/headscale"
+release_note = "1. Initial release 0.29.9, unmodified packaging of the official Docker Hub multi-arch image headscale/headscale:0.29.9-debug (x86_64 / aarch64).</br>2. Runs as non-root user (UID/GID 1000:1000) with atomic first-boot default config.yaml generation (zero hardcoded secrets), persistent ./data and ./config storage, and /ko-app/headscale health check."
+important = "Requires DockerEngine to be installed and enabled from the TOS App Center (port 18080). Headscale is a CLI/API control server without a built-in admin Web UI (visiting port 18080 shows a minimal page); manage users and nodes via docker exec lfy-headscale headscale .... Before production use, edit config/config.yaml to replace placeholder server_url and dns.base_domain with your real HTTPS domain behind a reverse proxy."
+
+[it-it]
+name = "Headscale (Community)"
+auth = "LFY"
+descript = "An open-source, self-hosted implementation of the Tailscale control server for private WireGuard mesh VPN networks, keeping all node state, keys, and configuration on your local NAS. Unofficial third-party package based on the open-source Headscale project (BSD-3-Clause License). Compatible with Tailscale clients; not affiliated with Tailscale Inc. Upstream: https://github.com/juanfont/headscale"
+release_note = "1. Initial release 0.29.9, unmodified packaging of the official Docker Hub multi-arch image headscale/headscale:0.29.9-debug (x86_64 / aarch64).</br>2. Runs as non-root user (UID/GID 1000:1000) with atomic first-boot default config.yaml generation (zero hardcoded secrets), persistent ./data and ./config storage, and /ko-app/headscale health check."
+important = "Requires DockerEngine to be installed and enabled from the TOS App Center (port 18080). Headscale is a CLI/API control server without a built-in admin Web UI (visiting port 18080 shows a minimal page); manage users and nodes via docker exec lfy-headscale headscale .... Before production use, edit config/config.yaml to replace placeholder server_url and dns.base_domain with your real HTTPS domain behind a reverse proxy."
+
+[es-es]
+name = "Headscale (Community)"
+auth = "LFY"
+descript = "An open-source, self-hosted implementation of the Tailscale control server for private WireGuard mesh VPN networks, keeping all node state, keys, and configuration on your local NAS. Unofficial third-party package based on the open-source Headscale project (BSD-3-Clause License). Compatible with Tailscale clients; not affiliated with Tailscale Inc. Upstream: https://github.com/juanfont/headscale"
+release_note = "1. Initial release 0.29.9, unmodified packaging of the official Docker Hub multi-arch image headscale/headscale:0.29.9-debug (x86_64 / aarch64).</br>2. Runs as non-root user (UID/GID 1000:1000) with atomic first-boot default config.yaml generation (zero hardcoded secrets), persistent ./data and ./config storage, and /ko-app/headscale health check."
+important = "Requires DockerEngine to be installed and enabled from the TOS App Center (port 18080). Headscale is a CLI/API control server without a built-in admin Web UI (visiting port 18080 shows a minimal page); manage users and nodes via docker exec lfy-headscale headscale .... Before production use, edit config/config.yaml to replace placeholder server_url and dns.base_domain with your real HTTPS domain behind a reverse proxy."
+
+[hu-hu]
+name = "Headscale (Community)"
+auth = "LFY"
+descript = "An open-source, self-hosted implementation of the Tailscale control server for private WireGuard mesh VPN networks, keeping all node state, keys, and configuration on your local NAS. Unofficial third-party package based on the open-source Headscale project (BSD-3-Clause License). Compatible with Tailscale clients; not affiliated with Tailscale Inc. Upstream: https://github.com/juanfont/headscale"
+release_note = "1. Initial release 0.29.9, unmodified packaging of the official Docker Hub multi-arch image headscale/headscale:0.29.9-debug (x86_64 / aarch64).</br>2. Runs as non-root user (UID/GID 1000:1000) with atomic first-boot default config.yaml generation (zero hardcoded secrets), persistent ./data and ./config storage, and /ko-app/headscale health check."
+important = "Requires DockerEngine to be installed and enabled from the TOS App Center (port 18080). Headscale is a CLI/API control server without a built-in admin Web UI (visiting port 18080 shows a minimal page); manage users and nodes via docker exec lfy-headscale headscale .... Before production use, edit config/config.yaml to replace placeholder server_url and dns.base_domain with your real HTTPS domain behind a reverse proxy."
+
+[pl-pl]
+name = "Headscale (Community)"
+auth = "LFY"
+descript = "An open-source, self-hosted implementation of the Tailscale control server for private WireGuard mesh VPN networks, keeping all node state, keys, and configuration on your local NAS. Unofficial third-party package based on the open-source Headscale project (BSD-3-Clause License). Compatible with Tailscale clients; not affiliated with Tailscale Inc. Upstream: https://github.com/juanfont/headscale"
+release_note = "1. Initial release 0.29.9, unmodified packaging of the official Docker Hub multi-arch image headscale/headscale:0.29.9-debug (x86_64 / aarch64).</br>2. Runs as non-root user (UID/GID 1000:1000) with atomic first-boot default config.yaml generation (zero hardcoded secrets), persistent ./data and ./config storage, and /ko-app/headscale health check."
+important = "Requires DockerEngine to be installed and enabled from the TOS App Center (port 18080). Headscale is a CLI/API control server without a built-in admin Web UI (visiting port 18080 shows a minimal page); manage users and nodes via docker exec lfy-headscale headscale .... Before production use, edit config/config.yaml to replace placeholder server_url and dns.base_domain with your real HTTPS domain behind a reverse proxy."
+
+[tr-tr]
+name = "Headscale (Community)"
+auth = "LFY"
+descript = "An open-source, self-hosted implementation of the Tailscale control server for private WireGuard mesh VPN networks, keeping all node state, keys, and configuration on your local NAS. Unofficial third-party package based on the open-source Headscale project (BSD-3-Clause License). Compatible with Tailscale clients; not affiliated with Tailscale Inc. Upstream: https://github.com/juanfont/headscale"
+release_note = "1. Initial release 0.29.9, unmodified packaging of the official Docker Hub multi-arch image headscale/headscale:0.29.9-debug (x86_64 / aarch64).</br>2. Runs as non-root user (UID/GID 1000:1000) with atomic first-boot default config.yaml generation (zero hardcoded secrets), persistent ./data and ./config storage, and /ko-app/headscale health check."
+important = "Requires DockerEngine to be installed and enabled from the TOS App Center (port 18080). Headscale is a CLI/API control server without a built-in admin Web UI (visiting port 18080 shows a minimal page); manage users and nodes via docker exec lfy-headscale headscale .... Before production use, edit config/config.yaml to replace placeholder server_url and dns.base_domain with your real HTTPS domain behind a reverse proxy."
+
+[ru-ru]
+name = "Headscale (Community)"
+auth = "LFY"
+descript = "An open-source, self-hosted implementation of the Tailscale control server for private WireGuard mesh VPN networks, keeping all node state, keys, and configuration on your local NAS. Unofficial third-party package based on the open-source Headscale project (BSD-3-Clause License). Compatible with Tailscale clients; not affiliated with Tailscale Inc. Upstream: https://github.com/juanfont/headscale"
+release_note = "1. Initial release 0.29.9, unmodified packaging of the official Docker Hub multi-arch image headscale/headscale:0.29.9-debug (x86_64 / aarch64).</br>2. Runs as non-root user (UID/GID 1000:1000) with atomic first-boot default config.yaml generation (zero hardcoded secrets), persistent ./data and ./config storage, and /ko-app/headscale health check."
+important = "Requires DockerEngine to be installed and enabled from the TOS App Center (port 18080). Headscale is a CLI/API control server without a built-in admin Web UI (visiting port 18080 shows a minimal page); manage users and nodes via docker exec lfy-headscale headscale .... Before production use, edit config/config.yaml to replace placeholder server_url and dns.base_domain with your real HTTPS domain behind a reverse proxy."
+
+[pt-pt]
+name = "Headscale (Community)"
+auth = "LFY"
+descript = "An open-source, self-hosted implementation of the Tailscale control server for private WireGuard mesh VPN networks, keeping all node state, keys, and configuration on your local NAS. Unofficial third-party package based on the open-source Headscale project (BSD-3-Clause License). Compatible with Tailscale clients; not affiliated with Tailscale Inc. Upstream: https://github.com/juanfont/headscale"
+release_note = "1. Initial release 0.29.9, unmodified packaging of the official Docker Hub multi-arch image headscale/headscale:0.29.9-debug (x86_64 / aarch64).</br>2. Runs as non-root user (UID/GID 1000:1000) with atomic first-boot default config.yaml generation (zero hardcoded secrets), persistent ./data and ./config storage, and /ko-app/headscale health check."
+important = "Requires DockerEngine to be installed and enabled from the TOS App Center (port 18080). Headscale is a CLI/API control server without a built-in admin Web UI (visiting port 18080 shows a minimal page); manage users and nodes via docker exec lfy-headscale headscale .... Before production use, edit config/config.yaml to replace placeholder server_url and dns.base_domain with your real HTTPS domain behind a reverse proxy."
+
+[cs-cz]
+name = "Headscale (Community)"
+auth = "LFY"
+descript = "An open-source, self-hosted implementation of the Tailscale control server for private WireGuard mesh VPN networks, keeping all node state, keys, and configuration on your local NAS. Unofficial third-party package based on the open-source Headscale project (BSD-3-Clause License). Compatible with Tailscale clients; not affiliated with Tailscale Inc. Upstream: https://github.com/juanfont/headscale"
+release_note = "1. Initial release 0.29.9, unmodified packaging of the official Docker Hub multi-arch image headscale/headscale:0.29.9-debug (x86_64 / aarch64).</br>2. Runs as non-root user (UID/GID 1000:1000) with atomic first-boot default config.yaml generation (zero hardcoded secrets), persistent ./data and ./config storage, and /ko-app/headscale health check."
+important = "Requires DockerEngine to be installed and enabled from the TOS App Center (port 18080). Headscale is a CLI/API control server without a built-in admin Web UI (visiting port 18080 shows a minimal page); manage users and nodes via docker exec lfy-headscale headscale .... Before production use, edit config/config.yaml to replace placeholder server_url and dns.base_domain with your real HTTPS domain behind a reverse proxy."
+
+[da-dk]
+name = "Headscale (Community)"
+auth = "LFY"
+descript = "An open-source, self-hosted implementation of the Tailscale control server for private WireGuard mesh VPN networks, keeping all node state, keys, and configuration on your local NAS. Unofficial third-party package based on the open-source Headscale project (BSD-3-Clause License). Compatible with Tailscale clients; not affiliated with Tailscale Inc. Upstream: https://github.com/juanfont/headscale"
+release_note = "1. Initial release 0.29.9, unmodified packaging of the official Docker Hub multi-arch image headscale/headscale:0.29.9-debug (x86_64 / aarch64).</br>2. Runs as non-root user (UID/GID 1000:1000) with atomic first-boot default config.yaml generation (zero hardcoded secrets), persistent ./data and ./config storage, and /ko-app/headscale health check."
+important = "Requires DockerEngine to be installed and enabled from the TOS App Center (port 18080). Headscale is a CLI/API control server without a built-in admin Web UI (visiting port 18080 shows a minimal page); manage users and nodes via docker exec lfy-headscale headscale .... Before production use, edit config/config.yaml to replace placeholder server_url and dns.base_domain with your real HTTPS domain behind a reverse proxy."
+
+[nl-nl]
+name = "Headscale (Community)"
+auth = "LFY"
+descript = "An open-source, self-hosted implementation of the Tailscale control server for private WireGuard mesh VPN networks, keeping all node state, keys, and configuration on your local NAS. Unofficial third-party package based on the open-source Headscale project (BSD-3-Clause License). Compatible with Tailscale clients; not affiliated with Tailscale Inc. Upstream: https://github.com/juanfont/headscale"
+release_note = "1. Initial release 0.29.9, unmodified packaging of the official Docker Hub multi-arch image headscale/headscale:0.29.9-debug (x86_64 / aarch64).</br>2. Runs as non-root user (UID/GID 1000:1000) with atomic first-boot default config.yaml generation (zero hardcoded secrets), persistent ./data and ./config storage, and /ko-app/headscale health check."
+important = "Requires DockerEngine to be installed and enabled from the TOS App Center (port 18080). Headscale is a CLI/API control server without a built-in admin Web UI (visiting port 18080 shows a minimal page); manage users and nodes via docker exec lfy-headscale headscale .... Before production use, edit config/config.yaml to replace placeholder server_url and dns.base_domain with your real HTTPS domain behind a reverse proxy."
+
+[nb-no]
+name = "Headscale (Community)"
+auth = "LFY"
+descript = "An open-source, self-hosted implementation of the Tailscale control server for private WireGuard mesh VPN networks, keeping all node state, keys, and configuration on your local NAS. Unofficial third-party package based on the open-source Headscale project (BSD-3-Clause License). Compatible with Tailscale clients; not affiliated with Tailscale Inc. Upstream: https://github.com/juanfont/headscale"
+release_note = "1. Initial release 0.29.9, unmodified packaging of the official Docker Hub multi-arch image headscale/headscale:0.29.9-debug (x86_64 / aarch64).</br>2. Runs as non-root user (UID/GID 1000:1000) with atomic first-boot default config.yaml generation (zero hardcoded secrets), persistent ./data and ./config storage, and /ko-app/headscale health check."
+important = "Requires DockerEngine to be installed and enabled from the TOS App Center (port 18080). Headscale is a CLI/API control server without a built-in admin Web UI (visiting port 18080 shows a minimal page); manage users and nodes via docker exec lfy-headscale headscale .... Before production use, edit config/config.yaml to replace placeholder server_url and dns.base_domain with your real HTTPS domain behind a reverse proxy."
+
+[sv-se]
+name = "Headscale (Community)"
+auth = "LFY"
+descript = "An open-source, self-hosted implementation of the Tailscale control server for private WireGuard mesh VPN networks, keeping all node state, keys, and configuration on your local NAS. Unofficial third-party package based on the open-source Headscale project (BSD-3-Clause License). Compatible with Tailscale clients; not affiliated with Tailscale Inc. Upstream: https://github.com/juanfont/headscale"
+release_note = "1. Initial release 0.29.9, unmodified packaging of the official Docker Hub multi-arch image headscale/headscale:0.29.9-debug (x86_64 / aarch64).</br>2. Runs as non-root user (UID/GID 1000:1000) with atomic first-boot default config.yaml generation (zero hardcoded secrets), persistent ./data and ./config storage, and /ko-app/headscale health check."
+important = "Requires DockerEngine to be installed and enabled from the TOS App Center (port 18080). Headscale is a CLI/API control server without a built-in admin Web UI (visiting port 18080 shows a minimal page); manage users and nodes via docker exec lfy-headscale headscale .... Before production use, edit config/config.yaml to replace placeholder server_url and dns.base_domain with your real HTTPS domain behind a reverse proxy."
+
+[el-gr]
+name = "Headscale (Community)"
+auth = "LFY"
+descript = "An open-source, self-hosted implementation of the Tailscale control server for private WireGuard mesh VPN networks, keeping all node state, keys, and configuration on your local NAS. Unofficial third-party package based on the open-source Headscale project (BSD-3-Clause License). Compatible with Tailscale clients; not affiliated with Tailscale Inc. Upstream: https://github.com/juanfont/headscale"
+release_note = "1. Initial release 0.29.9, unmodified packaging of the official Docker Hub multi-arch image headscale/headscale:0.29.9-debug (x86_64 / aarch64).</br>2. Runs as non-root user (UID/GID 1000:1000) with atomic first-boot default config.yaml generation (zero hardcoded secrets), persistent ./data and ./config storage, and /ko-app/headscale health check."
+important = "Requires DockerEngine to be installed and enabled from the TOS App Center (port 18080). Headscale is a CLI/API control server without a built-in admin Web UI (visiting port 18080 shows a minimal page); manage users and nodes via docker exec lfy-headscale headscale .... Before production use, edit config/config.yaml to replace placeholder server_url and dns.base_domain with your real HTTPS domain behind a reverse proxy."
+
+[ro-ro]
+name = "Headscale (Community)"
+auth = "LFY"
+descript = "An open-source, self-hosted implementation of the Tailscale control server for private WireGuard mesh VPN networks, keeping all node state, keys, and configuration on your local NAS. Unofficial third-party package based on the open-source Headscale project (BSD-3-Clause License). Compatible with Tailscale clients; not affiliated with Tailscale Inc. Upstream: https://github.com/juanfont/headscale"
+release_note = "1. Initial release 0.29.9, unmodified packaging of the official Docker Hub multi-arch image headscale/headscale:0.29.9-debug (x86_64 / aarch64).</br>2. Runs as non-root user (UID/GID 1000:1000) with atomic first-boot default config.yaml generation (zero hardcoded secrets), persistent ./data and ./config storage, and /ko-app/headscale health check."
+important = "Requires DockerEngine to be installed and enabled from the TOS App Center (port 18080). Headscale is a CLI/API control server without a built-in admin Web UI (visiting port 18080 shows a minimal page); manage users and nodes via docker exec lfy-headscale headscale .... Before production use, edit config/config.yaml to replace placeholder server_url and dns.base_domain with your real HTTPS domain behind a reverse proxy."
+
+[th-th]
+name = "Headscale (Community)"
+auth = "LFY"
+descript = "An open-source, self-hosted implementation of the Tailscale control server for private WireGuard mesh VPN networks, keeping all node state, keys, and configuration on your local NAS. Unofficial third-party package based on the open-source Headscale project (BSD-3-Clause License). Compatible with Tailscale clients; not affiliated with Tailscale Inc. Upstream: https://github.com/juanfont/headscale"
+release_note = "1. Initial release 0.29.9, unmodified packaging of the official Docker Hub multi-arch image headscale/headscale:0.29.9-debug (x86_64 / aarch64).</br>2. Runs as non-root user (UID/GID 1000:1000) with atomic first-boot default config.yaml generation (zero hardcoded secrets), persistent ./data and ./config storage, and /ko-app/headscale health check."
+important = "Requires DockerEngine to be installed and enabled from the TOS App Center (port 18080). Headscale is a CLI/API control server without a built-in admin Web UI (visiting port 18080 shows a minimal page); manage users and nodes via docker exec lfy-headscale headscale .... Before production use, edit config/config.yaml to replace placeholder server_url and dns.base_domain with your real HTTPS domain behind a reverse proxy."
+
+[vi-vn]
+name = "Headscale (Community)"
+auth = "LFY"
+descript = "An open-source, self-hosted implementation of the Tailscale control server for private WireGuard mesh VPN networks, keeping all node state, keys, and configuration on your local NAS. Unofficial third-party package based on the open-source Headscale project (BSD-3-Clause License). Compatible with Tailscale clients; not affiliated with Tailscale Inc. Upstream: https://github.com/juanfont/headscale"
+release_note = "1. Initial release 0.29.9, unmodified packaging of the official Docker Hub multi-arch image headscale/headscale:0.29.9-debug (x86_64 / aarch64).</br>2. Runs as non-root user (UID/GID 1000:1000) with atomic first-boot default config.yaml generation (zero hardcoded secrets), persistent ./data and ./config storage, and /ko-app/headscale health check."
+important = "Requires DockerEngine to be installed and enabled from the TOS App Center (port 18080). Headscale is a CLI/API control server without a built-in admin Web UI (visiting port 18080 shows a minimal page); manage users and nodes via docker exec lfy-headscale headscale .... Before production use, edit config/config.yaml to replace placeholder server_url and dns.base_domain with your real HTTPS domain behind a reverse proxy."
+
+[id-id]
+name = "Headscale (Community)"
+auth = "LFY"
+descript = "An open-source, self-hosted implementation of the Tailscale control server for private WireGuard mesh VPN networks, keeping all node state, keys, and configuration on your local NAS. Unofficial third-party package based on the open-source Headscale project (BSD-3-Clause License). Compatible with Tailscale clients; not affiliated with Tailscale Inc. Upstream: https://github.com/juanfont/headscale"
+release_note = "1. Initial release 0.29.9, unmodified packaging of the official Docker Hub multi-arch image headscale/headscale:0.29.9-debug (x86_64 / aarch64).</br>2. Runs as non-root user (UID/GID 1000:1000) with atomic first-boot default config.yaml generation (zero hardcoded secrets), persistent ./data and ./config storage, and /ko-app/headscale health check."
+important = "Requires DockerEngine to be installed and enabled from the TOS App Center (port 18080). Headscale is a CLI/API control server without a built-in admin Web UI (visiting port 18080 shows a minimal page); manage users and nodes via docker exec lfy-headscale headscale .... Before production use, edit config/config.yaml to replace placeholder server_url and dns.base_domain with your real HTTPS domain behind a reverse proxy."
+
+[ar-sa]
+name = "Headscale (Community)"
+auth = "LFY"
+descript = "An open-source, self-hosted implementation of the Tailscale control server for private WireGuard mesh VPN networks, keeping all node state, keys, and configuration on your local NAS. Unofficial third-party package based on the open-source Headscale project (BSD-3-Clause License). Compatible with Tailscale clients; not affiliated with Tailscale Inc. Upstream: https://github.com/juanfont/headscale"
+release_note = "1. Initial release 0.29.9, unmodified packaging of the official Docker Hub multi-arch image headscale/headscale:0.29.9-debug (x86_64 / aarch64).</br>2. Runs as non-root user (UID/GID 1000:1000) with atomic first-boot default config.yaml generation (zero hardcoded secrets), persistent ./data and ./config storage, and /ko-app/headscale health check."
+important = "Requires DockerEngine to be installed and enabled from the TOS App Center (port 18080). Headscale is a CLI/API control server without a built-in admin Web UI (visiting port 18080 shows a minimal page); manage users and nodes via docker exec lfy-headscale headscale .... Before production use, edit config/config.yaml to replace placeholder server_url and dns.base_domain with your real HTTPS domain behind a reverse proxy."
+
+[he-il]
+name = "Headscale (Community)"
+auth = "LFY"
+descript = "An open-source, self-hosted implementation of the Tailscale control server for private WireGuard mesh VPN networks, keeping all node state, keys, and configuration on your local NAS. Unofficial third-party package based on the open-source Headscale project (BSD-3-Clause License). Compatible with Tailscale clients; not affiliated with Tailscale Inc. Upstream: https://github.com/juanfont/headscale"
+release_note = "1. Initial release 0.29.9, unmodified packaging of the official Docker Hub multi-arch image headscale/headscale:0.29.9-debug (x86_64 / aarch64).</br>2. Runs as non-root user (UID/GID 1000:1000) with atomic first-boot default config.yaml generation (zero hardcoded secrets), persistent ./data and ./config storage, and /ko-app/headscale health check."
+important = "Requires DockerEngine to be installed and enabled from the TOS App Center (port 18080). Headscale is a CLI/API control server without a built-in admin Web UI (visiting port 18080 shows a minimal page); manage users and nodes via docker exec lfy-headscale headscale .... Before production use, edit config/config.yaml to replace placeholder server_url and dns.base_domain with your real HTTPS domain behind a reverse proxy."

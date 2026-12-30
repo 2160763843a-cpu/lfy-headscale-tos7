@@ -1,0 +1,95 @@
+version: "3.8"
+
+services:
+  lfy-headscale:
+    image: headscale/headscale:0.29.9-debug
+    container_name: lfy-headscale
+    restart: unless-stopped
+    user: "1000:1000"
+    ports:
+      - "18080:8080"
+    volumes:
+      - ./data:/var/lib/headscale
+      - ./config:/etc/headscale
+    environment:
+      - TZ=${TZ:-Asia/Shanghai}
+    entrypoint: ["/busybox/sh", "-ec"]
+    command:
+      - |
+        if [ ! -s /etc/headscale/config.yaml ]; then
+          /busybox/cat > /etc/headscale/.config.yaml.tmp <<'EOF'
+        server_url: http://127.0.0.1:18080
+        listen_addr: 0.0.0.0:8080
+        metrics_listen_addr: ""
+        grpc_listen_addr: 127.0.0.1:50443
+        grpc_allow_insecure: false
+        noise:
+          private_key_path: /var/lib/headscale/noise_private.key
+        prefixes:
+          v4: 100.64.0.0/10
+          v6: fd7a:115c:a1e0::/48
+          allocation: sequential
+        derp:
+          server:
+            enabled: true
+            region_id: 999
+            region_code: custom
+            region_name: Custom DERP
+            stun_listen_addr: 0.0.0.0:3478
+            private_key_path: /var/lib/headscale/derp_server_private.key
+            automatically_add_embedded_derp_region: true
+            ipv4: 127.0.0.1
+          urls: []
+          paths: []
+          auto_update_enabled: false
+          update_frequency: 3h
+        disable_check_updates: true
+        database:
+          type: sqlite
+          sqlite:
+            path: /var/lib/headscale/db.sqlite
+            write_ahead_log: true
+            wal_autocheckpoint: 1000
+          gorm:
+            prepare_stmt: true
+            parameterized_queries: true
+            skip_err_record_not_found: true
+            slow_threshold: 1000
+        tls_letsencrypt_cache_dir: /var/lib/headscale/cache
+        log:
+          level: info
+          format: text
+        policy:
+          mode: file
+          path: ""
+        dns:
+          magic_dns: true
+          base_domain: example.com
+          override_local_dns: true
+          nameservers:
+            global:
+              - 1.1.1.1
+              - 1.0.0.1
+              - "2606:4700:4700::1111"
+              - "2606:4700:4700::1001"
+            split: {}
+          search_domains: []
+        unix_socket: /var/lib/headscale/headscale.sock
+        unix_socket_permission: "0770"
+        logtail:
+          enabled: false
+        EOF
+          /busybox/mv /etc/headscale/.config.yaml.tmp /etc/headscale/config.yaml
+        fi
+        exec /ko-app/headscale serve
+    healthcheck:
+      test: ["CMD", "/ko-app/headscale", "health"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+      start_period: 30s
+
+x-app-meta:
+  web:
+    port: 18080
+    protocol: http

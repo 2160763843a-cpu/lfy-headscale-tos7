@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  Original community package icon for lfy-headscale (TerraMaster TOS 7).
+  Geometric hexagonal mesh network hub emblem with community container badge.
+  Independent original artwork; not affiliated with Headscale or Tailscale Inc.
+-->
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" role="img" aria-label="Headscale Community Package">
+  <polygon points="240,48 406,144 406,336 240,432 74,336 74,144" fill="#082F49" stroke="#06B6D4" stroke-width="20" stroke-linejoin="round"/>
+  <polygon points="240,132 334,186 334,294 240,348 146,294 146,186" fill="none" stroke="#22D3EE" stroke-opacity="0.55" stroke-width="8" stroke-linejoin="round"/>
+  <line x1="240" y1="132" x2="240" y2="348" stroke="#38BDF8" stroke-width="10"/>
+  <line x1="334" y1="186" x2="146" y2="294" stroke="#38BDF8" stroke-width="10"/>
+  <line x1="334" y1="294" x2="146" y2="186" stroke="#38BDF8" stroke-width="10"/>
+  <circle cx="240" cy="132" r="18" fill="#0E7490" stroke="#A5F3FC" stroke-width="8"/>
+  <circle cx="334" cy="186" r="18" fill="#0E7490" stroke="#A5F3FC" stroke-width="8"/>
+  <circle cx="334" cy="294" r="18" fill="#0E7490" stroke="#A5F3FC" stroke-width="8"/>
+  <circle cx="240" cy="348" r="18" fill="#0E7490" stroke="#A5F3FC" stroke-width="8"/>
+  <circle cx="146" cy="294" r="18" fill="#0E7490" stroke="#A5F3FC" stroke-width="8"/>
+  <circle cx="146" cy="186" r="18" fill="#0E7490" stroke="#A5F3FC" stroke-width="8"/>
+  <circle cx="240" cy="240" r="36" fill="#06B6D4" stroke="#ECFEFF" stroke-width="12"/>
+  <circle cx="240" cy="240" r="12" fill="#082F49"/>
+  <g transform="translate(392 392)">
+    <circle cx="0" cy="0" r="68" fill="#0E7490" stroke="#ECFEFF" stroke-width="10"/>
+    <path d="M0 -34 L30 -17 L0 0 L-30 -17 Z" fill="#CFFAFE"/>
+    <path d="M-30 -17 L0 0 L0 34 L-30 17 Z" fill="#67E8F9"/>
+    <path d="M30 -17 L0 0 L0 34 L30 17 Z" fill="#22D3EE"/>
+  </g>
+</svg>
