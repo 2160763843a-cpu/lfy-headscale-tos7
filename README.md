@@ -168,3 +168,11 @@ cd lfy-headscale
 - **上游软件许可证**：上游项目 **Headscale**（<https://github.com/juanfont/headscale>，`Copyright (c) 2020, Juan Font`）采用 **BSD 3-Clause License** 开源，完整未删节的上游 BSD-3-Clause 许可证全文附于 [LICENSE](./LICENSE)。
 - **未修改原样分发声明**：本应用仅通过 `docker-compose.yml` 引用 Docker Hub 官方发布的 `headscale/headscale:0.29.9-debug` 镜像，未修改或重新编译任何上游 Headscale 源码或二进制文件。
 - **非关联与商标声明**：本应用与上游 Headscale 项目均与 Tailscale 或 Tailscale Inc. 无关联。
+
+## Privacy Policy
+
+Privacy policy (data stored on your NAS, retention, user rights, security
+measures, third-party sharing, deletion channel):
+https://github.com/2160763843a-cpu/lfy-headscale-tos7/blob/main/PRIVACY.md
+
+Third-party API disclosure: No third-party APIs are called by default; the embedded DERP relay runs locally. Clients connect to this server and to each other as you configure.
