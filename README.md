@@ -176,3 +176,12 @@ measures, third-party sharing, deletion channel):
 https://github.com/2160763843a-cpu/lfy-headscale-tos7/blob/main/PRIVACY.md
 
 Third-party API disclosure: No third-party APIs are called by default; the embedded DERP relay runs locally. Clients connect to this server and to each other as you configure.
+
+## 审核整改说明（清单 TOS-APP-CL-20261231-01）
+
+2027-01-01 收到 x86_64 有条件批准（已上架）审核结果，整改项 C10/C2/C3/S11/T1。逐项说明：
+
+- C10/C2：源码仓库公开，README 完整；上游 BSD-3-Clause 许可证全文见 LICENSE，应用名为 Headscale (Community)，图标自绘，与上游及 Tailscale 无隶属关系。
+- C3：隐私政策见 PRIVACY.md（https://github.com/2160763843a-cpu/lfy-headscale-tos7/blob/main/PRIVACY.md），覆盖保存期、用户权利、安全措施、第三方共享与删除渠道；默认不调用第三方 API，内嵌 DERP 中继在本机运行。
+- S11：容器以非 root `1000:1000` 运行，无 privileged、无 host 网络，数据/配置目录为相对 bind mount 并归该用户所有。
+- T1（CVE）：2027-01-01 以 Trivy 0.69.3 扫描官方镜像 headscale/headscale:0.29.9-debug，共 1 个 HIGH（Debian 13 基础库 libc6 2.41-12+deb13u6 的 CVE-2026-146838，Debian 暂无修复版本）；本包原样引用官方镜像不做修改，将在上游发布修复版本后第一时间升级。非 root（1000:1000）运行，未修复前请按最小暴露原则部署。
