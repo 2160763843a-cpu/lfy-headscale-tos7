@@ -185,3 +185,7 @@ Third-party API disclosure: No third-party APIs are called by default; the embed
 - C3：隐私政策见 PRIVACY.md（https://github.com/2160763843a-cpu/lfy-headscale-tos7/blob/main/PRIVACY.md），覆盖保存期、用户权利、安全措施、第三方共享与删除渠道；默认不调用第三方 API，内嵌 DERP 中继在本机运行。
 - S11：容器以非 root `1000:1000` 运行，无 privileged、无 host 网络，数据/配置目录为相对 bind mount 并归该用户所有。
 - T1（CVE）：2027-01-01 以 Trivy 0.69.3 扫描官方镜像 headscale/headscale:0.29.9-debug，共 1 个 HIGH（Debian 13 基础库 libc6 2.41-12+deb13u6 的 CVE-2026-146838，Debian 暂无修复版本）；本包原样引用官方镜像不做修改，将在上游发布修复版本后第一时间升级。非 root（1000:1000）运行，未修复前请按最小暴露原则部署。
+
+### aarch64 审核整改说明（清单 TOS-APP-CL-20270101-01）
+
+2027-01-02 aarch64 版有条件批准上架，整改项 C10/C3/T1 与 x86_64 版相同：C10 源码仓库公开、README 完整；C3 隐私政策见 PRIVACY.md（https://github.com/2160763843a-cpu/lfy-headscale-tos7/blob/main/PRIVACY.md）；T1 见上文 Trivy 0.69.3 扫描结论（官方镜像 headscale/headscale:0.29.9-debug 多架构同版，1 个 HIGH 为 Debian 13 libc6 CVE-2026-146838 且暂无修复，本包原样引用官方镜像，上游修复后第一时间升级，非 root 运行、按最小暴露原则部署）。下个版本提交时将引用本清单号复核。
